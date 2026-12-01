@@ -80,11 +80,18 @@ Academic report on vibration measurement technologies.
 
 Lab report investigating the performance of a vapour compression refrigerator with varying condenser pressures and temperatures.
 
-- [Report](Thermodynamics Lab Report.pdf)
+- [Report](Solid Mechanics Coursework.pdf)
 
 </div>
 
 <div class="card" markdown="1">
+
+### Vibration measurement technologies
+
+Report on designing and and carrying out the calculations for a temporary vertically rotating drawbridge to allow maintenance workers to move across a canal while still allowing boat access when the bridge is raised.
+- [Report](Thermodynamics Lab Report.pdf)
+
+</div>
 
 ### Water pump materials and processes
 
